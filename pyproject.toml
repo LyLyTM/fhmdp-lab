@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fhmdp-lab"
+version = "0.1.0"
+description = "Exact-rational laboratory for policy optimization in finite-horizon MDPs (arXiv:2612.26733)"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools]
+packages = ["fhmdp_lab"]
